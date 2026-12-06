@@ -193,7 +193,7 @@ android {
 	productFlavors {
 		create("normal") {
 			isDefault = true
-			applicationId = "org.ppsspp.ppsspp"
+			applicationId = "com.mewmoew22.tekken6ultimate"
 			dimension = "variant"
 			externalNativeBuild {
 				cmake {
