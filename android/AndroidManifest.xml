@@ -98,6 +98,16 @@
         </activity>
         <meta-data android:name="isGame" android:value="true" />
         <activity
+            android:name=".HubActivity"
+            android:exported="true"
+            android:theme="@android:style/Theme.Black.NoTitleBar.Fullscreen">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+                <category android:name="android.intent.category.LEANBACK_LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
             android:name=".ShortcutActivity"
             android:label="@string/shortcut_name"
             android:theme="@style/Theme.ShortcutChooser"
